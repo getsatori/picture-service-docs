@@ -10,7 +10,7 @@ https://api.sixthgearshop.ru/realms/abcppic
 
 ## 1. Поиск изображений по бренду/артикулу
 
-### `POST /realms/abcppic/multifinderbrands`
+### `POST multifinderbrands`
 
 Принимает `application/json` или `application/x-www-form-urlencoded`. Поддерживает пакетную обработку (до ~2 МБ тела).
 
